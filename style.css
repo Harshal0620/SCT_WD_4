@@ -1,0 +1,152 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #322a2a;
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.todo-container {
+  background: #1e1e1e;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 9px 30px rgba(0, 0, 0, 0.7);
+  width: 700px;
+  max-width: 95%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.todo-container:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.9);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #ffffff;
+  font-size: 28px;
+  transition: color 0.3s ease;
+}
+
+.todo-container:hover h2 {
+  color: #ff8b8b;
+}
+
+.task-stats {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #ffbaba;
+}
+
+.input-row {
+  display: flex;
+  gap: 12px;
+}
+
+input {
+  flex: 1;
+  padding: 14px;
+  border: 1px solid #e35757;
+  border-radius: 8px;
+  font-size: 17px;
+  background: #2b2b2b;
+  color: #fff;
+  transition: border 0.3s, background 0.3s;
+}
+
+input:focus {
+  border: 1px solid #ff8b8b;
+  background: #3b3b3b;
+}
+
+button {
+  padding: 12px 18px;
+  background: #e16670;
+  color: white;
+  border: none;
+  border-radius: 50px; /* Rounded buttons */
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #c8505b;
+  transform: translateY(-2px);
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.filters button.active {
+  background: #c8505b;
+  font-weight: bold;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-bottom: 1px solid #c92828;
+  font-size: 17px;
+  transition: background 0.3s, color 0.3s;
+}
+
+li:hover {
+  background: #2a2222;
+  color: #ff9a9a; /* Text color change on hover */
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.delete, .edit {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 50px; /* Rounded delete/edit buttons */
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.delete {
+  color: #ff4d4d;
+}
+
+.edit {
+  color: #4caf50;
+}
+
+.delete:hover {
+  background: rgba(255, 77, 77, 0.1);
+  color: #ff9999;
+}
+
+.edit:hover {
+  background: rgba(76, 175, 80, 0.1);
+  color: #8ef58e;
+}
